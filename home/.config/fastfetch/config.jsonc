@@ -1,7 +1,7 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
-    "source": "/home/josephc/Pictures/acoolimagefolder/m1snalrl2whe1.jpeg",
+    "source": "/home/josephc/.local/share/velvet/ff-angel.png",
     // auto = real image in kitty, colour blocks in Tilix/Alacritty
     "type": "auto",
     "width": 30,
@@ -10,7 +10,7 @@
   },
   "display": {
     // ANSI names, so the colours follow the Desk scheme's terminal palette
-    "color": { "keys": "yellow", "title": "blue", "separator": "90" },
+    "color": { "keys": "90", "title": "97", "separator": "90" },
     "separator": "  "
   },
   "modules": [
