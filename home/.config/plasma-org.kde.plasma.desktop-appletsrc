@@ -49,7 +49,7 @@ filterMimeTypes=application/x-desktop,application/x-ms-shortcut
 filterMode=2
 
 [Containments][27][Wallpaper][org.kde.image][General]
-Image=file:///home/josephc/Pictures/acoolimagefolder/cyber/Fantasy angel with crescent wing.png
+Image=file:///home/josephc/Pictures/Wallpapers/iss070e034731~orig.jpg
 SlidePaths=/usr/share/wallpapers/
 
 [Containments][3]
@@ -95,6 +95,10 @@ plugin=org.kde.plasma.pager
 [Containments][3][Applets][6]
 immutability=1
 plugin=org.kde.plasma.icontasks
+
+[Containments][3][Applets][6][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
 
 [Containments][3][Applets][6][Configuration][General]
 launchers=applications:systemsettings.desktop,preferred://filemanager,preferred://browser,applications:kitty.desktop
