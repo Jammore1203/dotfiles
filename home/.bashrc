@@ -112,3 +112,6 @@ if command -v fastfetch >/dev/null 2>&1; then
 elif command -v neofetch >/dev/null 2>&1; then
     neofetch
 fi
+
+# Amy shell sense (remove this line to stop recording commands)
+[ -f "$HOME/.local/lib/amy/amy-hook.bash" ] && . "$HOME/.local/lib/amy/amy-hook.bash"
